@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cheat Sheet - CSS Colors</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sono:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lekton:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main>
+      <table>
+        <colgroup>
+          <col />
+          <col />
+          <col />
+          <col />
+        </colgroup>
+        <caption>
+          Cheat Sheet - CSS Colors
+        </caption>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Syntax</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Keywords</td>
+            <td>&lt;property&gt;: keyword;</td>
+            <td>
+              These are predefined keywords that represent specific colors.
+              <br /><br />Example:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+                class="codeExample"
+                >color: red;</span
+              >
+            </td>
+          </tr>
+          <tr>
+            <td rowspan="3">Hexadecimal</td>
+            <td>&lt;property&gt;: #RRGGBB;</td>
+            <td>
+              Where RR (red), GG (green) and BB (blue) are hexadecimal values
+              between 00 and ff (same as decimal 0-255).
+              <br /><br />Example:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+                class="codeExample"
+                >color: #00FF00;</span
+              >
+            </td>
+          </tr>
+          <tr>
+            <td>&lt;property&gt;: #RGB;</td>
+            <td>
+              When the digits are the same in each pair.
+              <br /><br />Example:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+                class="codeExample"
+                >color:#0F0;</span
+              >
+            </td>
+          </tr>
+          <tr>
+            <td>&lt;property&gt;: #RRGGBBAA</td>
+            <td>
+              The fourth value AA (alpha) represents the opacity. Accepts values
+              between 00 and ff (same as decimal 0-255).
+              <br /><br />Example:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+              <span class="codeExample">color:#00FF0080;</span>
+            </td>
+          </tr>
+          <tr>
+            <td>RGB</td>
+            <td>&lt;property&gt;: rbg(red, green, blue);</td>
+            <td>
+              <ul>
+                <li>
+                  Number values: ranging between 0 and 255.
+                  <br />Example:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+                    class="codeExample"
+                    >color: rgb(0,0,255);</span
+                  >
+                </li>
+                <li>
+                  Percentage values: ranging between 0% and 100%.
+                  <br />Example:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+                    class="codeExample"
+                    >color: rgb(0%,0%,100%);</span
+                  >
+                </li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td>RGBA</td>
+            <td>&lt;property&gt;: rbg(red, green, blue, alpha);</td>
+            <td>
+              <ul>
+                <li>Accepts the same values ​​as RGB.</li>
+                <li>
+                  The optional fourth value represents the alpha value, the
+                  transparency of a color: ranging between 0 and 1.
+                  <br /><br />Example 1:
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="codeExample"
+                    >color: rgb(0,0,255,0.5);</span
+                  >
+                  <br /><br />Example 2:
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="codeExample"
+                    >color: rgb(0%,0%,100%,0.5);</span
+                  >
+                </li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td>HSL</td>
+            <td>&lt;property&gt;: hsl(hue, saturation, luminance);</td>
+            <td>
+              <ul>
+                <li>
+                  <span>hue</span>: A unitless number value. The base of the
+                  color. Represents an angle in the color wheel from 0 to 360.
+                </li>
+                <li>
+                  <span>saturation</span>: A percentage value. Represents the
+                  saturation of the base color. 0% represents a color with no
+                  saturation at all and it shows gray. 100% means the base color
+                  is full.
+                </li>
+                <li>
+                  <span>luminance</span>: A percentage value. Represents the
+                  brightness of the base color. 0% represents a color with no
+                  luminance at all and it shows black. 100% means full lightness
+                  and it shows white. 50% means the base color is full.
+                  <br /><br />Example: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+                    class="codeExample"
+                    >color: hsl(0, 100%, 50%);</span
+                  >
+                </li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td>HSLA</td>
+            <td>&lt;property&gt;: hsla(hue, saturation, luminance, alpha);</td>
+            <td>
+              <ul>
+                <li>Accepts the same values ​​as HSL.</li>
+                <li>
+                  The optional fourth value represents the alpha value, which is
+                  the transparency of the color: ranging between 0 and 1.<br /><br />Example:
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="codeExample"
+                    >color: hsla(120, 100%, 50%, 0.5);</span
+                  >
+                </li>
+              </ul>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+  </body>
+</html>
